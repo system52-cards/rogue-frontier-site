@@ -1,0 +1,1412 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="A tabletop roleplaying game documentation">
+      
+      
+      
+        <link rel="canonical" href="https://rogue-frontier.org/ship-components/">
+      
+      
+        <link rel="prev" href="../advancement/">
+      
+      
+        <link rel="next" href="../running-the-game/">
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.6.23">
+    
+    
+      
+        <title>Ship Components - Rogue Frontier</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.84d31ad4.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.06af60db.min.css">
+      
+      
+  
+  
+    
+      
+      
+    
+  
+    
+      
+      
+    
+  
+    
+      
+      
+    
+  
+    
+      
+      
+    
+  
+  
+  <style>:root{--md-admonition-icon--note:url('data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%3E%3Cpath%20d%3D%22m13.13%2022.19-1.63-3.83c1.57-.58%203.04-1.36%204.4-2.27zM5.64%2012.5l-3.83-1.63%206.1-2.77C7%209.46%206.22%2010.93%205.64%2012.5M19.22%204c.28%200%20.53%200%20.74.05.17%201.39-.02%204.25-3.3%207.53-1.7%201.71-3.73%203.02-6.01%203.89l-2.15-2.1c.92-2.31%202.23-4.34%203.92-6.03C15.18%204.58%2017.64%204%2019.22%204m0-2c-1.98%200-4.98.69-8.22%203.93-2.19%202.19-3.5%204.6-4.35%206.71-.28.75-.09%201.57.46%202.13l2.13%202.12c.38.38.89.61%201.42.61.23%200%20.47-.06.7-.15A19.1%2019.1%200%200%200%2018.07%2013c5.66-5.66%203.54-10.61%203.54-10.61S20.7%202%2019.22%202m-4.68%207.46c-.78-.78-.78-2.05%200-2.83s2.05-.78%202.83%200c.77.78.78%202.05%200%202.83s-2.05.78-2.83%200m-5.66%207.07-1.41-1.41zM6.24%2022l3.64-3.64c-.34-.09-.67-.24-.97-.45L4.83%2022zM2%2022h1.41l4.77-4.76-1.42-1.41L2%2020.59zm0-2.83%204.09-4.08c-.21-.3-.36-.62-.45-.97L2%2017.76z%22/%3E%3C/svg%3E');--md-admonition-icon--tip:url('data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Cpath%20d%3D%22M8%201.5c-2.363%200-4%201.69-4%203.75%200%20.984.424%201.625.984%202.304l.214.253c.223.264.47.556.673.848.284.411.537.896.621%201.49a.75.75%200%200%201-1.484.211c-.04-.282-.163-.547-.37-.847a9%209%200%200%200-.542-.68q-.126-.149-.268-.32C3.201%207.75%202.5%206.766%202.5%205.25%202.5%202.31%204.863%200%208%200s5.5%202.31%205.5%205.25c0%201.516-.701%202.5-1.328%203.259q-.142.172-.268.319c-.207.245-.383.453-.541.681-.208.3-.33.565-.37.847a.751.751%200%200%201-1.485-.212c.084-.593.337-1.078.621-1.489.203-.292.45-.584.673-.848q.113-.133.213-.253c.561-.679.985-1.32.985-2.304%200-2.06-1.637-3.75-4-3.75M5.75%2012h4.5a.75.75%200%200%201%200%201.5h-4.5a.75.75%200%200%201%200-1.5M6%2015.25a.75.75%200%200%201%20.75-.75h2.5a.75.75%200%200%201%200%201.5h-2.5a.75.75%200%200%201-.75-.75%22/%3E%3C/svg%3E');--md-admonition-icon--example:url('data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%3E%3Cpath%20d%3D%22M11.19%202.25c.78.01%201.52.48%201.81%201.25l5%2011.95c.09.26.14.55.13.8a2.02%202.02%200%200%201-1.23%201.8L9.53%2021.1c-.26.12-.53.15-.79.15A2%202%200%200%201%206.93%2020L1.97%208.05c-.42-1.01.07-2.18%201.09-2.6l7.36-3.05c.25-.09.51-.15.77-.15m3.48%200h1.45a2%202%200%200%201%202%202v6.35zm5.46%201.54%201.34.57a1.99%201.99%200%200%201%201.09%202.6l-2.43%205.86zm-8.94.43L3.8%207.29%208.77%2019.3l7.4-3.06zM8.65%208.54l3.23%202.41-.44%204.01-3.23-2.42z%22/%3E%3C/svg%3E');--md-admonition-icon--info:url('data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%3E%3Cpath%20d%3D%22m19%201-5%205v11l5-4.5zm2%204v13.5c-1.1-.35-2.3-.5-3.5-.5-1.7%200-4.15.65-5.5%201.5V6c-1.45-1.1-3.55-1.5-5.5-1.5S2.45%204.9%201%206v14.65c0%20.25.25.5.5.5.1%200%20.15-.05.25-.05C3.1%2020.45%205.05%2020%206.5%2020c1.95%200%204.05.4%205.5%201.5%201.35-.85%203.8-1.5%205.5-1.5%201.65%200%203.35.3%204.75%201.05.1.05.15.05.25.05.25%200%20.5-.25.5-.5V6c-.6-.45-1.25-.75-2-1M10%2018.41C8.75%2018.09%207.5%2018%206.5%2018c-1.06%200-2.32.19-3.5.5V7.13c.91-.4%202.14-.63%203.5-.63s2.59.23%203.5.63z%22/%3E%3C/svg%3E');}</style>
+
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/font-size-toggle.css">
+    
+      <link rel="stylesheet" href="../assets/stylesheets/cyan-glow.css">
+    
+      <link rel="stylesheet" href="../assets/stylesheets/nav-highlight.css">
+    
+      <link rel="stylesheet" href="../assets/stylesheets/quality-modal.css">
+    
+      <link rel="stylesheet" href="../assets/stylesheets/index-minimal.css">
+    
+      <link rel="stylesheet" href="../assets/stylesheets/suit-highlight.css">
+    
+      <link rel="stylesheet" href="../assets/stylesheets/grid-cards.css">
+    
+      <link rel="stylesheet" href="../assets/stylesheets/card-notation.css">
+    
+      <link rel="stylesheet" href="../assets/stylesheets/table-rowspan.css">
+    
+      <link rel="stylesheet" href="../assets/stylesheets/table-colspan.css">
+    
+      <link rel="stylesheet" href="../assets/stylesheets/inline-logo.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+    
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="black" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#ship-components" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+      <div data-md-color-scheme="default" data-md-component="outdated" hidden>
+        
+          <aside class="md-banner md-banner--warning">
+            <div class="md-banner__inner md-grid md-typeset">
+              
+  You're viewing an older version of this document.
+  <a href="../..">Go to the latest version.</a>
+
+            </div>
+            <script>var el=document.querySelector("[data-md-component=outdated]"),base=new URL(".."),outdated=__md_get("__outdated",sessionStorage,base);!0===outdated&&el&&(el.hidden=!1)</script>
+          </aside>
+        
+      </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="Rogue Frontier" class="md-header__button md-logo" aria-label="Rogue Frontier" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Rogue Frontier
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    <div class="font-size-toggle">
+      <button class="font-size-toggle__button" aria-label="Font size options" aria-expanded="false">
+        <span class="font-size-toggle__icon">
+          <span class="a-small">A</span><span class="a-medium">A</span><span class="a-large">A</span>
+        </span>
+      </button>
+      <div class="font-size-toggle__dropdown" hidden>
+        <button data-size="small" role="menuitem">Small</button>
+        <button data-size="medium" role="menuitem">Medium</button>
+        <button data-size="large" role="menuitem">Large</button>
+      </div>
+    </div>
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/system52-cards/rogue-frontier" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    system52-cards/rogue-frontier
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Rogue Frontier" class="md-nav__button md-logo" aria-label="Rogue Frontier" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Rogue Frontier
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/system52-cards/rogue-frontier" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    system52-cards/rogue-frontier
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Intro
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../core-mechanic/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Core Mechanic
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../character-creation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Character Creation
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ship-fitting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Ship Fitting
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../playing-the-game/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Playing the Game
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../advancement/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Advancement
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    Ship Components
+    
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    Ship Components
+    
+  </span>
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#understanding-this-list" class="md-nav__link">
+    <span class="md-ellipsis">
+      Understanding This List
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#defense-components" class="md-nav__link">
+    <span class="md-ellipsis">
+      ♣ Defense Components
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#engine-components" class="md-nav__link">
+    <span class="md-ellipsis">
+      ♦ Engine Components
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="♦ Engine Components">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#jump-drives" class="md-nav__link">
+    <span class="md-ellipsis">
+      ♦ Jump Drives
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#sublight-drives" class="md-nav__link">
+    <span class="md-ellipsis">
+      ♦ Sublight Drives
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#navigation-systems" class="md-nav__link">
+    <span class="md-ellipsis">
+      ♦ Navigation Systems
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#specialty-engine-components" class="md-nav__link">
+    <span class="md-ellipsis">
+      ♦ Specialty Engine Components
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#offense-components" class="md-nav__link">
+    <span class="md-ellipsis">
+      ♠ Offense Components
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#crew-components" class="md-nav__link">
+    <span class="md-ellipsis">
+      ♥ Crew Components
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../running-the-game/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Running the Game
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../contacts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Contacts
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../qualities/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Qualities
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../quick-reference/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Quick Reference
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../about/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    About
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#understanding-this-list" class="md-nav__link">
+    <span class="md-ellipsis">
+      Understanding This List
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#defense-components" class="md-nav__link">
+    <span class="md-ellipsis">
+      ♣ Defense Components
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#engine-components" class="md-nav__link">
+    <span class="md-ellipsis">
+      ♦ Engine Components
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="♦ Engine Components">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#jump-drives" class="md-nav__link">
+    <span class="md-ellipsis">
+      ♦ Jump Drives
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#sublight-drives" class="md-nav__link">
+    <span class="md-ellipsis">
+      ♦ Sublight Drives
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#navigation-systems" class="md-nav__link">
+    <span class="md-ellipsis">
+      ♦ Navigation Systems
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#specialty-engine-components" class="md-nav__link">
+    <span class="md-ellipsis">
+      ♦ Specialty Engine Components
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#offense-components" class="md-nav__link">
+    <span class="md-ellipsis">
+      ♠ Offense Components
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#crew-components" class="md-nav__link">
+    <span class="md-ellipsis">
+      ♥ Crew Components
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="ship-components">Ship Components<a class="headerlink" href="#ship-components" title="Permanent link">&para;</a></h1>
+<p>The details of how Ship Components work are explained on the <a href="../ship-fitting/#ship-components">Ship Fitting</a> page. This page provides lists of all the available Ship Components. Your GM may decide to add or remove some as they see fit; these are the default recommendations.</p>
+<h2 id="understanding-this-list">Understanding This List<a class="headerlink" href="#understanding-this-list" title="Permanent link">&para;</a></h2>
+<p>Each Ship Component has the following attributes:</p>
+<ul>
+<li><strong>Capability Suit</strong> - The suit category (♣ Defense, ♦ Engine, ♠ Offense, ♥ Crew)</li>
+<li><strong>Capability Rating</strong> - The Capability Rating this Component provides in Challenges (Ace to King)</li>
+<li><strong>Damage Type</strong> - For ♠ Offense Components, the kind of damage the weapon deals (Laser, Kinetic or Ion). Shields soak by damage type; see <a href="../playing-the-game/#damage-types-and-shields">Damage Types and Shields</a></li>
+<li><strong>Fit Rating</strong> - How much of its suit's <a href="../ship-fitting/#capability-fit-maximums">Capability Fit Maximum</a> this Component consumes when installed</li>
+<li><strong>Loot Cost</strong> - Suggested amount of Loot required to purchase this Component (up to GM discretion)</li>
+<li><strong>Special Features</strong> - Unique abilities or restrictions</li>
+</ul>
+<div class="admonition note">
+<p class="admonition-title">Restricted Components</p>
+<p>Components with the <code>+restricted</code> tag cannot be legally purchased in most Regions. The GM may require the Characters to get access to black markets or shadowy NPCs in order to purchase these.</p>
+</div>
+<h2 id="defense-components">♣ Defense Components<a class="headerlink" href="#defense-components" title="Permanent link">&para;</a></h2>
+<p>Defense Components help your Ship avoid damage during firefights, collisions and other mishaps. Shields and Armor absorb Conditions, keeping your other Components online and fully functional. The full mechanics are described in <a href="../playing-the-game/#damage-types-and-shields">Damage Types and Shields</a>.</p>
+<table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Capability Rating</th>
+<th>Fit Rating</th>
+<th>Loot Cost</th>
+<th>Special Features</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Particle Shield I</td>
+<td>4</td>
+<td>1</td>
+<td>3</td>
+<td>Soaks Kinetic damage only (railguns, torpedoes, collisions and other impacts)</td>
+</tr>
+<tr>
+<td>Particle Shield II</td>
+<td>6</td>
+<td>3</td>
+<td>6</td>
+<td>Soaks Kinetic damage only (railguns, torpedoes, collisions and other impacts)</td>
+</tr>
+<tr>
+<td>Particle Shield III</td>
+<td>8</td>
+<td>5</td>
+<td>10</td>
+<td>Soaks Kinetic damage only (railguns, torpedoes, collisions and other impacts)</td>
+</tr>
+<tr>
+<td>Particle Shield IV</td>
+<td>10</td>
+<td>7</td>
+<td>14</td>
+<td>Soaks Kinetic damage only (railguns, torpedoes, collisions and other impacts)</td>
+</tr>
+<tr>
+<td>Ray Shield I</td>
+<td>4</td>
+<td>1</td>
+<td>1</td>
+<td>Soaks Laser damage only</td>
+</tr>
+<tr>
+<td>Ray Shield II</td>
+<td>6</td>
+<td>3</td>
+<td>3</td>
+<td>Soaks Laser damage only</td>
+</tr>
+<tr>
+<td>Ray Shield III</td>
+<td>8</td>
+<td>5</td>
+<td>6</td>
+<td>Soaks Laser damage only</td>
+</tr>
+<tr>
+<td>Ray Shield IV</td>
+<td>10</td>
+<td>7</td>
+<td>10</td>
+<td>Soaks Laser damage only</td>
+</tr>
+<tr>
+<td>Ablative Armor I</td>
+<td>N/A</td>
+<td>2</td>
+<td>1</td>
+<td>Expend to absorb one Component Consequence of any Rating; the armor is destroyed and must be bought and installed again</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition note">
+<p class="admonition-title">Expending Ablative Armor</p>
+<p>Ablative Armor is reactive. On a Miss, if the GM inflicts a Condition on a Ship Component or attempts to advance an existing one, the Players may choose to expend the Ship's Ablative Armor to absorb the Consequence completely. This works regardless of the Consequence's Rating, suit, or damage type, even Ion. The Ablative Armor Component is destroyed, not disabled. The Characters would need to buy and install a new Ablative Armor Component to gain the benefit again.</p>
+</div>
+<h2 id="engine-components">♦ Engine Components<a class="headerlink" href="#engine-components" title="Permanent link">&para;</a></h2>
+<p>Engine Components are all the propulsion and navigation systems on your Ship.</p>
+<h3 id="jump-drives">♦ Jump Drives<a class="headerlink" href="#jump-drives" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Capability Rating</th>
+<th>Fit Rating</th>
+<th>Loot Cost</th>
+<th>Special Features</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Jump Drive Mark I</td>
+<td>2</td>
+<td>1</td>
+<td>2</td>
+<td></td>
+</tr>
+<tr>
+<td>Jump Drive Mark II</td>
+<td>4</td>
+<td>1</td>
+<td>4</td>
+<td></td>
+</tr>
+<tr>
+<td>Jump Drive Mark III</td>
+<td>6</td>
+<td>2</td>
+<td>6</td>
+<td></td>
+</tr>
+<tr>
+<td>Jump Drive Mark IV</td>
+<td>8</td>
+<td>3</td>
+<td>8</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h3 id="sublight-drives">♦ Sublight Drives<a class="headerlink" href="#sublight-drives" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Capability Rating</th>
+<th>Fit Rating</th>
+<th>Loot Cost</th>
+<th>Special Features</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sublight Drive I</td>
+<td>2</td>
+<td>1</td>
+<td>1</td>
+<td></td>
+</tr>
+<tr>
+<td>Sublight Drive II</td>
+<td>4</td>
+<td>2</td>
+<td>4</td>
+<td></td>
+</tr>
+<tr>
+<td>Sublight Drive III</td>
+<td>6</td>
+<td>2</td>
+<td>6</td>
+<td></td>
+</tr>
+<tr>
+<td>Sublight Drive IV</td>
+<td>8</td>
+<td>4</td>
+<td>8</td>
+<td></td>
+</tr>
+<tr>
+<td>Sublight Drive V</td>
+<td>10</td>
+<td>4</td>
+<td>10</td>
+<td></td>
+</tr>
+<tr>
+<td>Sublight Drive VI</td>
+<td>13</td>
+<td>5</td>
+<td>12</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h3 id="navigation-systems">♦ Navigation Systems<a class="headerlink" href="#navigation-systems" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Capability Rating</th>
+<th>Fit Rating</th>
+<th>Loot Cost</th>
+<th>Special Features</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Jump Atlas Mark I</td>
+<td>1</td>
+<td>0</td>
+<td>4</td>
+<td>Used by Astrogators to reduce Jump Challenge Rating</td>
+</tr>
+<tr>
+<td>Jump Atlas Mark II</td>
+<td>2</td>
+<td>0</td>
+<td>5</td>
+<td>Used by Astrogators to reduce Jump Challenge Rating</td>
+</tr>
+<tr>
+<td>Jump Atlas Mark III</td>
+<td>3</td>
+<td>0</td>
+<td>6</td>
+<td>Used by Astrogators to reduce Jump Challenge Rating</td>
+</tr>
+<tr>
+<td>Jump Atlas Mark IV</td>
+<td>4</td>
+<td>0</td>
+<td>7</td>
+<td>Used by Astrogators to reduce Jump Challenge Rating</td>
+</tr>
+<tr>
+<td>Nav AI</td>
+<td>N/A</td>
+<td>0</td>
+<td>1</td>
+<td>Allows bonus from Jump Atlas when calculating a Jump without an Astrogator</td>
+</tr>
+</tbody>
+</table>
+<h3 id="specialty-engine-components">♦ Specialty Engine Components<a class="headerlink" href="#specialty-engine-components" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Capability Rating</th>
+<th>Fit Rating</th>
+<th>Loot Cost</th>
+<th>Special Features</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tractor Beam</td>
+<td>6</td>
+<td>2</td>
+<td>2</td>
+<td>• Immobilizes another ship<br>• <code>+restricted</code></td>
+</tr>
+<tr>
+<td>Hacked Transponder I</td>
+<td>6</td>
+<td>0</td>
+<td>3</td>
+<td>• Allows a Ship to hide its identity<br>• <code>+restricted</code></td>
+</tr>
+<tr>
+<td>Hacked Transponder II</td>
+<td>8</td>
+<td>0</td>
+<td>4</td>
+<td>• Allows a Ship to hide its identity<br>• <code>+restricted</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="offense-components">♠ Offense Components<a class="headerlink" href="#offense-components" title="Permanent link">&para;</a></h2>
+<p>Offense Components represent the weapons your Ship has installed. Every weapon deals a damage type: Laser, Kinetic or Ion. Shields only block the damage type they are built for, so a well-armed Ship carries more than one kind of gun.</p>
+<table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Damage Type</th>
+<th>Capability Rating</th>
+<th>Fit Rating</th>
+<th>Loot Cost</th>
+<th>Special Features</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Laser Cannon I</td>
+<td>Laser</td>
+<td>4</td>
+<td>2</td>
+<td>1</td>
+<td></td>
+</tr>
+<tr>
+<td>Laser Cannon II</td>
+<td>Laser</td>
+<td>6</td>
+<td>3</td>
+<td>3</td>
+<td></td>
+</tr>
+<tr>
+<td>Ion Cannon I</td>
+<td>Ion</td>
+<td>4</td>
+<td>2</td>
+<td>6</td>
+<td>• Ignores Shields<br>• <code>+restricted</code></td>
+</tr>
+<tr>
+<td>Ion Cannon II</td>
+<td>Ion</td>
+<td>6</td>
+<td>4</td>
+<td>10</td>
+<td>• Ignores Shields<br>• <code>+restricted</code></td>
+</tr>
+<tr>
+<td>Hyper Laser I</td>
+<td>Laser</td>
+<td>8</td>
+<td>3</td>
+<td>6</td>
+<td><code>+restricted</code></td>
+</tr>
+<tr>
+<td>Hyper Laser II</td>
+<td>Laser</td>
+<td>10</td>
+<td>5</td>
+<td>10</td>
+<td><code>+restricted</code></td>
+</tr>
+<tr>
+<td>Railgun I</td>
+<td>Kinetic</td>
+<td>4</td>
+<td>3</td>
+<td>3</td>
+<td></td>
+</tr>
+<tr>
+<td>Railgun II</td>
+<td>Kinetic</td>
+<td>6</td>
+<td>4</td>
+<td>6</td>
+<td></td>
+</tr>
+<tr>
+<td>Photon Torpedoes I</td>
+<td>Kinetic</td>
+<td>8</td>
+<td>5</td>
+<td>10</td>
+<td><code>+restricted</code></td>
+</tr>
+<tr>
+<td>Photon Torpedoes II</td>
+<td>Kinetic</td>
+<td>10</td>
+<td>7</td>
+<td>14</td>
+<td><code>+restricted</code></td>
+</tr>
+</tbody>
+</table>
+<div class="admonition note">
+<p class="admonition-title">Damage Types and Shields</p>
+<p>The three damage types give the GM a lever for scaling ship encounters.</p>
+<p>When the Players are attacking another ship, the GM decides whether the target has Shields that match the damage types the crew's weapons deal. If it does, the fight is harder for the Players. Mechanically, the target ship has <code>+armor</code> (see <a href="../running-the-game/#tags-in-challenges">Tags in Challenges</a>), so its Shields must be dealt with before the ship itself can be taken down. If the target has no matching Shields, or the crew is firing Ion Cannons (which bypass Shields entirely), the target does not have <code>+armor</code> and can be attacked directly, making for an easier fight.</p>
+<p>Likewise, when the Players are being attacked, the GM decides whether the attacker deals a damage type the crew's Shields can block. If not, the fight is harder for the Players, because they cannot soak those Conditions on a Shield and the Conditions land on other Components instead. If the crew's Ship carries both Ray and Particle Shields, the GM needs to reach for Ion weapons to increase the difficulty of a Ship fight. However, Ion weapons are Restricted, so law-abiding ships will not be carrying them. A well-shielded Ship only faces that threat where the crew is embattled in lawless space.</p>
+</div>
+<h2 id="crew-components">♥ Crew Components<a class="headerlink" href="#crew-components" title="Permanent link">&para;</a></h2>
+<p>Crew Components are designed to support the crew and provide comfort and space for passengers and cargo.</p>
+<p>Crew Component Capabilities must be used in Ship Challenges that draw on their function. For example, if a Character is using the Medbay to recover from a Condition (perhaps because it had a Recovery Requirement), then the Medbay's ♥ Hearts will be one of the Capabilities in the Challenge. As in every Ship Challenge, the other Capability will come from the Character.</p>
+<p>Likewise, Cargo Bay Capabilities will be used in any Ship Challenge involving hiding or securing cargo. Service Drones will be used in any Ship Challenge where the Characters are attempting to remove a Ship Condition that requires a hangar.</p>
+<p>The GM may also require that, without a Galley, Characters lack the space and privacy needed to recover from certain emotional (♥ Hearts) or mental (♠ Spades) Conditions.</p>
+<table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Capability Rating</th>
+<th>Fit Rating</th>
+<th>Loot Cost</th>
+<th>Special Features</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Medbay</td>
+<td>4</td>
+<td>1</td>
+<td>4</td>
+<td>Allows for treatment of Conditions that require advanced medical care</td>
+</tr>
+<tr>
+<td>Advanced Medbay</td>
+<td>8</td>
+<td>2</td>
+<td>8</td>
+<td>• Allows for treatment of Conditions that require advanced medical care<br>• Each Character may remove a 1 point ♣ Clubs Condition each Session</td>
+</tr>
+<tr>
+<td>Galley</td>
+<td>4</td>
+<td>1</td>
+<td>2</td>
+<td>• Allows transporting passengers and having social interactions aboard the Ship<br>• Each Character may remove a 1 point ♥ Hearts Condition each Session</td>
+</tr>
+<tr>
+<td>Luxe Galley</td>
+<td>8</td>
+<td>2</td>
+<td>8</td>
+<td>• Allows transporting passengers and having social interactions aboard the Ship<br>• Each Character may remove a 1 point ♥ Hearts Condition and a 1 point ♠ Spades Condition each Session</td>
+</tr>
+<tr>
+<td>Cargo Bay I</td>
+<td>4</td>
+<td>1</td>
+<td>2</td>
+<td>• Allows transporting large volumes of cargo<br>• Can store up to 4 Loot<br>• Hidden compartments for smuggling contraband</td>
+</tr>
+<tr>
+<td>Cargo Bay II</td>
+<td>6</td>
+<td>2</td>
+<td>4</td>
+<td>• Allows transporting large volumes of cargo<br>• Can store up to 6 Loot<br>• Hidden compartments for smuggling contraband</td>
+</tr>
+<tr>
+<td>Cargo Bay III</td>
+<td>8</td>
+<td>4</td>
+<td>8</td>
+<td>• Allows transporting large volumes of cargo<br>• Can store up to 8 Loot<br>• Hidden compartments for smuggling contraband<br>• Each Character may remove a 1 point ♦ Diamonds Condition each Session</td>
+</tr>
+<tr>
+<td>Cargo Bay IV</td>
+<td>10</td>
+<td>8</td>
+<td>16</td>
+<td>• Allows transporting large volumes of cargo<br>• Can store up to 10 Loot<br>• Hidden compartments for smuggling contraband<br>• Each Character may remove a 1 point ♦ Diamonds Condition each Session</td>
+</tr>
+<tr>
+<td>Service Drones</td>
+<td>4</td>
+<td>1</td>
+<td>6</td>
+<td>• Allow working on the outside of the Ship even in deep space<br>• Count as a hangar for repairing and installing the Ship's own Components</td>
+</tr>
+<tr>
+<td>Advanced Service Drones</td>
+<td>8</td>
+<td>2</td>
+<td>12</td>
+<td>• Allow working on the outside of the Ship even in deep space<br>• Count as a hangar for repairing and installing the Ship's own Components<br>• Remove one 1 point Condition from a Ship Component each Session</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition note">
+<p class="admonition-title">Condition Removals Stack</p>
+<p>The Condition removal benefits in the table above all stack. Each Component grants its own removal each Session, in addition to the free 1 point Condition of any suit that every Character removes at the start of each Session. A removal cannot clear a Condition whose <a href="../running-the-game/#adding-recovery-requirements">Recovery Requirement</a> has not been met.</p>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Cargo Bay Benefits in More Detail</p>
+<p>Cargo Bays add a Loot Track to the Ship. This is an abstract means of representing how much valuable "stuff" the Ship can carry. It doesn't matter how physically large the items are. A Ship with a Cargo Bay I can carry 4 Loot worth of tiny microchips or 4 Loot worth of Pholuxian Cattle. Characters can also convert their personal Loot into Ship Loot, as described in <a href="../advancement/#ship-loot-tracks">Ship Loot Tracks</a>.</p>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../advancement/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Advancement">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Advancement
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../running-the-game/" class="md-footer__link md-footer__link--next" aria-label="Next: Running the Game">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Running the Game
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Version 1.0.0
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      <script id="__config" type="application/json">{"base": "..", "features": ["content.code.copy", "content.tooltips", "navigation.expand", "navigation.footer", "navigation.indexes", "navigation.sections", "navigation.tracking", "search.highlight", "search.suggest", "toc.follow"], "search": "../assets/javascripts/workers/search.973d3a69.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": {"default": "latest", "provider": "mike"}}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.f55a23d4.min.js"></script>
+      
+        <script src="../assets/javascripts/font-size-toggle.js"></script>
+      
+        <script src="../assets/javascripts/quality-modal.js"></script>
+      
+        <script src="../assets/javascripts/card-notation.js"></script>
+      
+        <script src="../assets/javascripts/suit-styling.js"></script>
+      
+        <script src="../assets/javascripts/grid-cards.js"></script>
+      
+        <script src="../assets/javascripts/table-rowspan.js"></script>
+      
+        <script src="../assets/javascripts/table-colspan.js"></script>
+      
+    
+  </body>
+</html>

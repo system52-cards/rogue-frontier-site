@@ -1,0 +1,7 @@
+/* Cells merged by table-colspan.js — override any center alignment inherited
+   from the leftmost merged column so long-form text reads naturally.
+   !important is needed because column alignment (:---:) is applied as an
+   inline style attribute on each td, which beats plain selectors. */
+.md-typeset table[data-colspan-applied] td.colspan-cell {
+  text-align: left !important;
+}

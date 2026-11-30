@@ -1,0 +1,26 @@
+/* Cyan glow for H1 headings only */
+
+:root {
+  --retro-cyan: #00d9ff;
+  --retro-glow: rgba(0, 217, 255, 0.5);
+}
+
+/* H1 - Cyan with glow effect */
+.md-typeset h1 {
+  color: var(--retro-cyan);
+  text-shadow:
+    0 0 10px var(--retro-glow),
+    0 0 20px var(--retro-glow);
+}
+
+/* H3 - Cyan color without glow */
+.md-typeset h3 {
+  color: var(--retro-cyan);
+}
+
+/* Grid card headings - cyan color */
+.md-typeset .grid.cards > ul > li > strong:first-child,
+.md-typeset .grid.cards > ul > li > p:first-child,
+.md-typeset .grid.cards > ul > li > :first-child > strong {
+  color: var(--retro-cyan) !important;
+}

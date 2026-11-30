@@ -1,0 +1,163 @@
+/* Font Size Toggle Widget - Material for MkDocs Compatible */
+
+/* Widget container positioning in header */
+.font-size-toggle {
+  position: relative;
+  display: inline-block;
+  margin-right: 1rem;
+}
+
+/* Main toggle button */
+.font-size-toggle__button {
+  background: transparent;
+  border: none;
+  color: var(--md-default-fg-color);
+  cursor: pointer;
+  padding: 0.4rem 0.6rem;
+  border-radius: 4px;
+  font-family: var(--md-text-font-family);
+  font-weight: 500;
+  line-height: 1;
+  transition: background 0.2s ease;
+}
+
+.font-size-toggle__button:hover {
+  background: rgba(0, 217, 255, 0.15);
+}
+
+.font-size-toggle__icon {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 1px;
+}
+
+.font-size-toggle__icon .a-small {
+  font-size: 12px;
+}
+
+.font-size-toggle__icon .a-medium {
+  font-size: 16px;
+}
+
+.font-size-toggle__icon .a-large {
+  font-size: 20px;
+}
+
+/* Dropdown menu */
+.font-size-toggle__dropdown {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  margin-top: 0.25rem;
+  background: var(--md-default-bg-color);
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 4px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  min-width: 120px;
+  z-index: 1000;
+  opacity: 0;
+  transform: translateY(-8px);
+  transition: opacity 0.2s ease, transform 0.2s ease;
+  pointer-events: none;
+}
+
+.font-size-toggle__dropdown[hidden] {
+  display: none;
+}
+
+.font-size-toggle__dropdown:not([hidden]) {
+  display: flex;
+  flex-direction: column;
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+/* Dropdown menu items */
+.font-size-toggle__dropdown button {
+  background: transparent;
+  border: none;
+  color: var(--md-default-fg-color);
+  cursor: pointer;
+  padding: 0.5rem 1rem;
+  padding-right: 2rem;
+  text-align: left;
+  font-family: var(--md-text-font-family);
+  font-size: 14px;
+  transition: background 0.2s ease;
+  position: relative;
+}
+
+.font-size-toggle__dropdown button:hover {
+  background: rgba(0, 217, 255, 0.15);
+}
+
+/* Selected item indicator */
+.font-size-toggle__dropdown button.selected::after {
+  content: "✓";
+  position: absolute;
+  right: 0.75rem;
+  color: var(--retro-cyan);
+  font-weight: bold;
+}
+
+.font-size-toggle__dropdown button:first-child {
+  border-radius: 4px 4px 0 0;
+}
+
+.font-size-toggle__dropdown button:last-child {
+  border-radius: 0 0 4px 4px;
+}
+
+/*
+ * Font size scaling strategy:
+ * - Apply font-size changes to main content area only (.md-typeset)
+ * - Leave header and sidebar navigation untouched
+ * - Prevents navigation rebuilding issues during instant loading
+ */
+
+/* Small: 14px */
+html.font-small .md-typeset {
+  font-size: 14px !important;
+}
+
+/* Admonition elements need explicit font-size for small */
+html.font-small .md-typeset .admonition,
+html.font-small .md-typeset .admonition p,
+html.font-small .md-typeset .admonition li,
+html.font-small .md-typeset .admonition-title {
+  font-size: 14px !important;
+}
+
+/* Medium: 18px (Material docs default appearance) */
+html.font-medium .md-typeset {
+  font-size: 18px !important;
+}
+
+/* Admonition elements need explicit font-size for medium */
+html.font-medium .md-typeset .admonition,
+html.font-medium .md-typeset .admonition p,
+html.font-medium .md-typeset .admonition li,
+html.font-medium .md-typeset .admonition-title {
+  font-size: 18px !important;
+}
+
+/* Large: 20px */
+html.font-large .md-typeset {
+  font-size: 20px !important;
+}
+
+/* Admonition elements need explicit font-size for large */
+html.font-large .md-typeset .admonition,
+html.font-large .md-typeset .admonition p,
+html.font-large .md-typeset .admonition li,
+html.font-large .md-typeset .admonition-title {
+  font-size: 20px !important;
+}
+
+/* Responsive: hide on mobile */
+@media screen and (max-width: 76.25em) {
+  .font-size-toggle {
+    display: none;
+  }
+}

@@ -1,0 +1,14 @@
+/* Cyan navigation highlighting */
+
+/* Navigation link hover - cyan */
+.md-nav__link:hover {
+  color: var(--retro-cyan) !important;
+}
+
+/* Active navigation item - cyan with background */
+.md-nav__link--active {
+  background-color: rgba(0, 217, 255, 0.15) !important;
+  color: var(--retro-cyan) !important;
+  border-left: 3px solid var(--retro-cyan);
+  font-weight: 600;
+}

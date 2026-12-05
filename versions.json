@@ -1,10 +1,18 @@
 [
   {
-    "version": "1.0",
-    "title": "1.0",
+    "version": "1.1",
+    "title": "1.1",
     "aliases": [
       "latest"
     ],
+    "properties": {
+      "semver": "1.1.0"
+    }
+  },
+  {
+    "version": "1.0",
+    "title": "1.0",
+    "aliases": [],
     "properties": {
       "semver": "1.0.3"
     }

@@ -1,0 +1,21 @@
+/* Cells merged by table-rowspan.js — keep the merged cell content top-aligned
+   so it reads as a heading for the rows it groups. Target via the cell's parent
+   table's data attribute (not a class on the table itself — Material's default
+   table styling is scoped to table:not([class]) and any class opts the table
+   out of padding, borders, and the rest). */
+.md-typeset table[data-rowspan-applied] td.merged-cell {
+  vertical-align: top;
+}
+
+/* Vertical column separators — Material's default tables only have row borders,
+   but column boundaries become hard to track when leading cells span many rows. */
+.md-typeset table[data-rowspan-applied] th:not(:last-child),
+.md-typeset table[data-rowspan-applied] td:not(:last-child) {
+  border-right: 1px solid var(--md-typeset-table-color, rgba(255, 255, 255, 0.07));
+}
+
+/* Bump the suit icon size inside merge-applied tables so the symbol reads
+   as the visual anchor for the rows it groups. */
+.md-typeset table[data-rowspan-applied] .suit-icon {
+  font-size: 1.6em;
+}

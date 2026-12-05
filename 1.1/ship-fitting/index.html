@@ -1,0 +1,1400 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="A tabletop roleplaying game documentation">
+      
+      
+      
+        <link rel="canonical" href="https://rogue-frontier.org/ship-fitting/">
+      
+      
+        <link rel="prev" href="../character-creation/">
+      
+      
+        <link rel="next" href="../playing-the-game/">
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.6.23">
+    
+    
+      
+        <title>Ship Fitting - Rogue Frontier</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.84d31ad4.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.06af60db.min.css">
+      
+      
+  
+  
+    
+      
+      
+    
+  
+    
+      
+      
+    
+  
+    
+      
+      
+    
+  
+    
+      
+      
+    
+  
+  
+  <style>:root{--md-admonition-icon--note:url('data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%3E%3Cpath%20d%3D%22m13.13%2022.19-1.63-3.83c1.57-.58%203.04-1.36%204.4-2.27zM5.64%2012.5l-3.83-1.63%206.1-2.77C7%209.46%206.22%2010.93%205.64%2012.5M19.22%204c.28%200%20.53%200%20.74.05.17%201.39-.02%204.25-3.3%207.53-1.7%201.71-3.73%203.02-6.01%203.89l-2.15-2.1c.92-2.31%202.23-4.34%203.92-6.03C15.18%204.58%2017.64%204%2019.22%204m0-2c-1.98%200-4.98.69-8.22%203.93-2.19%202.19-3.5%204.6-4.35%206.71-.28.75-.09%201.57.46%202.13l2.13%202.12c.38.38.89.61%201.42.61.23%200%20.47-.06.7-.15A19.1%2019.1%200%200%200%2018.07%2013c5.66-5.66%203.54-10.61%203.54-10.61S20.7%202%2019.22%202m-4.68%207.46c-.78-.78-.78-2.05%200-2.83s2.05-.78%202.83%200c.77.78.78%202.05%200%202.83s-2.05.78-2.83%200m-5.66%207.07-1.41-1.41zM6.24%2022l3.64-3.64c-.34-.09-.67-.24-.97-.45L4.83%2022zM2%2022h1.41l4.77-4.76-1.42-1.41L2%2020.59zm0-2.83%204.09-4.08c-.21-.3-.36-.62-.45-.97L2%2017.76z%22/%3E%3C/svg%3E');--md-admonition-icon--tip:url('data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Cpath%20d%3D%22M8%201.5c-2.363%200-4%201.69-4%203.75%200%20.984.424%201.625.984%202.304l.214.253c.223.264.47.556.673.848.284.411.537.896.621%201.49a.75.75%200%200%201-1.484.211c-.04-.282-.163-.547-.37-.847a9%209%200%200%200-.542-.68q-.126-.149-.268-.32C3.201%207.75%202.5%206.766%202.5%205.25%202.5%202.31%204.863%200%208%200s5.5%202.31%205.5%205.25c0%201.516-.701%202.5-1.328%203.259q-.142.172-.268.319c-.207.245-.383.453-.541.681-.208.3-.33.565-.37.847a.751.751%200%200%201-1.485-.212c.084-.593.337-1.078.621-1.489.203-.292.45-.584.673-.848q.113-.133.213-.253c.561-.679.985-1.32.985-2.304%200-2.06-1.637-3.75-4-3.75M5.75%2012h4.5a.75.75%200%200%201%200%201.5h-4.5a.75.75%200%200%201%200-1.5M6%2015.25a.75.75%200%200%201%20.75-.75h2.5a.75.75%200%200%201%200%201.5h-2.5a.75.75%200%200%201-.75-.75%22/%3E%3C/svg%3E');--md-admonition-icon--example:url('data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%3E%3Cpath%20d%3D%22M11.19%202.25c.78.01%201.52.48%201.81%201.25l5%2011.95c.09.26.14.55.13.8a2.02%202.02%200%200%201-1.23%201.8L9.53%2021.1c-.26.12-.53.15-.79.15A2%202%200%200%201%206.93%2020L1.97%208.05c-.42-1.01.07-2.18%201.09-2.6l7.36-3.05c.25-.09.51-.15.77-.15m3.48%200h1.45a2%202%200%200%201%202%202v6.35zm5.46%201.54%201.34.57a1.99%201.99%200%200%201%201.09%202.6l-2.43%205.86zm-8.94.43L3.8%207.29%208.77%2019.3l7.4-3.06zM8.65%208.54l3.23%202.41-.44%204.01-3.23-2.42z%22/%3E%3C/svg%3E');--md-admonition-icon--info:url('data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%3E%3Cpath%20d%3D%22m19%201-5%205v11l5-4.5zm2%204v13.5c-1.1-.35-2.3-.5-3.5-.5-1.7%200-4.15.65-5.5%201.5V6c-1.45-1.1-3.55-1.5-5.5-1.5S2.45%204.9%201%206v14.65c0%20.25.25.5.5.5.1%200%20.15-.05.25-.05C3.1%2020.45%205.05%2020%206.5%2020c1.95%200%204.05.4%205.5%201.5%201.35-.85%203.8-1.5%205.5-1.5%201.65%200%203.35.3%204.75%201.05.1.05.15.05.25.05.25%200%20.5-.25.5-.5V6c-.6-.45-1.25-.75-2-1M10%2018.41C8.75%2018.09%207.5%2018%206.5%2018c-1.06%200-2.32.19-3.5.5V7.13c.91-.4%202.14-.63%203.5-.63s2.59.23%203.5.63z%22/%3E%3C/svg%3E');}</style>
+
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/font-size-toggle.css">
+    
+      <link rel="stylesheet" href="../assets/stylesheets/cyan-glow.css">
+    
+      <link rel="stylesheet" href="../assets/stylesheets/nav-highlight.css">
+    
+      <link rel="stylesheet" href="../assets/stylesheets/quality-modal.css">
+    
+      <link rel="stylesheet" href="../assets/stylesheets/index-minimal.css">
+    
+      <link rel="stylesheet" href="../assets/stylesheets/suit-highlight.css">
+    
+      <link rel="stylesheet" href="../assets/stylesheets/grid-cards.css">
+    
+      <link rel="stylesheet" href="../assets/stylesheets/card-notation.css">
+    
+      <link rel="stylesheet" href="../assets/stylesheets/table-rowspan.css">
+    
+      <link rel="stylesheet" href="../assets/stylesheets/table-colspan.css">
+    
+      <link rel="stylesheet" href="../assets/stylesheets/inline-logo.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+    
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="black" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#ship-fitting" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+      <div data-md-color-scheme="default" data-md-component="outdated" hidden>
+        
+          <aside class="md-banner md-banner--warning">
+            <div class="md-banner__inner md-grid md-typeset">
+              
+  <span class="md-outdated-message" data-latest="../.."></span>
+
+            </div>
+            <script>var el=document.querySelector("[data-md-component=outdated]"),base=new URL(".."),outdated=__md_get("__outdated",sessionStorage,base);!0===outdated&&el&&(el.hidden=!1)</script>
+          </aside>
+        
+      </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="Rogue Frontier" class="md-header__button md-logo" aria-label="Rogue Frontier" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Rogue Frontier
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    <div class="font-size-toggle">
+      <button class="font-size-toggle__button" aria-label="Font size options" aria-expanded="false">
+        <span class="font-size-toggle__icon">
+          <span class="a-small">A</span><span class="a-medium">A</span><span class="a-large">A</span>
+        </span>
+      </button>
+      <div class="font-size-toggle__dropdown" hidden>
+        <button data-size="small" role="menuitem">Small</button>
+        <button data-size="medium" role="menuitem">Medium</button>
+        <button data-size="large" role="menuitem">Large</button>
+      </div>
+    </div>
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/system52-cards/rogue-frontier" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    system52-cards/rogue-frontier
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Rogue Frontier" class="md-nav__button md-logo" aria-label="Rogue Frontier" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Rogue Frontier
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/system52-cards/rogue-frontier" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    system52-cards/rogue-frontier
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Intro
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../core-mechanic/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Core Mechanic
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../character-creation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Character Creation
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    Ship Fitting
+    
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    Ship Fitting
+    
+  </span>
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#ship-capabilities-and-components" class="md-nav__link">
+    <span class="md-ellipsis">
+      Ship Capabilities and Components
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-ship-sheet" class="md-nav__link">
+    <span class="md-ellipsis">
+      The Ship Sheet
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ship-class" class="md-nav__link">
+    <span class="md-ellipsis">
+      Ship Class
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ship-classes" class="md-nav__link">
+    <span class="md-ellipsis">
+      Ship Classes
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ship-components" class="md-nav__link">
+    <span class="md-ellipsis">
+      Ship Components
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Ship Components">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#ship-component-capability" class="md-nav__link">
+    <span class="md-ellipsis">
+      Ship Component Capability
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ship-component-fit-rating" class="md-nav__link">
+    <span class="md-ellipsis">
+      Ship Component Fit Rating
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#capability-fit-maximums" class="md-nav__link">
+    <span class="md-ellipsis">
+      Capability Fit Maximums
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#max-component-size" class="md-nav__link">
+    <span class="md-ellipsis">
+      Max Component Size
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#starter-loadouts" class="md-nav__link">
+    <span class="md-ellipsis">
+      Starter Loadouts
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Starter Loadouts">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#vagabond-starter" class="md-nav__link">
+    <span class="md-ellipsis">
+      Vagabond starter
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#star-cruiser-starter" class="md-nav__link">
+    <span class="md-ellipsis">
+      Star Cruiser starter
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#merchantman-starter" class="md-nav__link">
+    <span class="md-ellipsis">
+      Merchantman starter
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#buying-and-selling-ships" class="md-nav__link">
+    <span class="md-ellipsis">
+      Buying and Selling Ships
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Buying and Selling Ships">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#ship-price" class="md-nav__link">
+    <span class="md-ellipsis">
+      Ship Price
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#selling-and-trading-in" class="md-nav__link">
+    <span class="md-ellipsis">
+      Selling and Trading In
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../playing-the-game/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Playing the Game
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../advancement/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Advancement
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ship-components/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Ship Components
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../running-the-game/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Running the Game
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../contacts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Contacts
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../qualities/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Qualities
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../quick-reference/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Quick Reference
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../about/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    About
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#ship-capabilities-and-components" class="md-nav__link">
+    <span class="md-ellipsis">
+      Ship Capabilities and Components
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-ship-sheet" class="md-nav__link">
+    <span class="md-ellipsis">
+      The Ship Sheet
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ship-class" class="md-nav__link">
+    <span class="md-ellipsis">
+      Ship Class
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ship-classes" class="md-nav__link">
+    <span class="md-ellipsis">
+      Ship Classes
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ship-components" class="md-nav__link">
+    <span class="md-ellipsis">
+      Ship Components
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Ship Components">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#ship-component-capability" class="md-nav__link">
+    <span class="md-ellipsis">
+      Ship Component Capability
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ship-component-fit-rating" class="md-nav__link">
+    <span class="md-ellipsis">
+      Ship Component Fit Rating
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#capability-fit-maximums" class="md-nav__link">
+    <span class="md-ellipsis">
+      Capability Fit Maximums
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#max-component-size" class="md-nav__link">
+    <span class="md-ellipsis">
+      Max Component Size
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#starter-loadouts" class="md-nav__link">
+    <span class="md-ellipsis">
+      Starter Loadouts
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Starter Loadouts">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#vagabond-starter" class="md-nav__link">
+    <span class="md-ellipsis">
+      Vagabond starter
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#star-cruiser-starter" class="md-nav__link">
+    <span class="md-ellipsis">
+      Star Cruiser starter
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#merchantman-starter" class="md-nav__link">
+    <span class="md-ellipsis">
+      Merchantman starter
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#buying-and-selling-ships" class="md-nav__link">
+    <span class="md-ellipsis">
+      Buying and Selling Ships
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Buying and Selling Ships">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#ship-price" class="md-nav__link">
+    <span class="md-ellipsis">
+      Ship Price
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#selling-and-trading-in" class="md-nav__link">
+    <span class="md-ellipsis">
+      Selling and Trading In
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="ship-fitting">Ship Fitting<a class="headerlink" href="#ship-fitting" title="Permanent link">&para;</a></h1>
+<p>Each crew starts with a Ship. It's their means of travel and for many crew, also their home. During the first session, the GM and the Players should describe how the crew got their Ship. The GM can decide whether the Ship comes with any caveats. For example, the Characters may have stolen the Ship and the rightful owner is on the hunt for them. Or perhaps they took out a loan and need to pay it back by gaining Loot. The GM can also decide the Characters own the Ship with no strings attached. It's up to the GM and the backstory of the crew.</p>
+<p>The Ship is a shared resource for the crew. It has its own <a href="https://docs.google.com/spreadsheets/d/1k8KlhKZt_u4vRkoJlK2iIIUQDEaJvc7lufRf-dvV3xs">Ship Sheet</a> with attributes that come into play during <a href="../playing-the-game/#ship-challenges">Ship Challenges</a>. The Ship can also be advanced using XP and Loot, as described in <a href="../advancement/#upgrading-your-ship">Advancement</a>.</p>
+<h2 id="ship-capabilities-and-components">Ship Capabilities and Components<a class="headerlink" href="#ship-capabilities-and-components" title="Permanent link">&para;</a></h2>
+<p>Ship Components are what Characters will use in <a href="../playing-the-game/#ship-challenges">Ship Challenges</a> to speed their way through an asteroid belt, execute an FTL Jump or even heal injuries if the Ship is equipped with a Medbay Component. Ship Components are modular pieces of equipment that Characters install onto their Ships. Characters can upgrade or replace the Ship Components on their Ship, provided they have the Loot and a hangar bay in which to do the work.</p>
+<p>Ship Components have Capabilities with a suit and a Rating, just like Characters. But on a Ship, each Capability represents a different realm than it does on a Character:</p>
+<ul>
+<li><strong>♣ Clubs</strong> - Defense</li>
+<li><strong>♦ Diamonds</strong> - Engine</li>
+<li><strong>♠ Spades</strong> - Offense</li>
+<li><strong>♥ Hearts</strong> - Crew</li>
+</ul>
+<h4 id="clubs-capability"><strong>♣ Clubs Capability</strong><a class="headerlink" href="#clubs-capability" title="Permanent link">&para;</a></h4>
+<p>The Ship's ♣ Clubs Capability represents its defensive systems. Shields and Armor absorb Conditions from enemy fire and collisions, keeping the Ship's other Components online and operational.</p>
+<h4 id="diamonds-capability"><strong>♦ Diamonds Capability</strong><a class="headerlink" href="#diamonds-capability" title="Permanent link">&para;</a></h4>
+<p>The Ship's ♦ Diamonds Capability covers its propulsion and navigation systems: sublight drive, FTL drive, Jump Atlas, and specialty engine gear. When a Challenge involves moving the Ship in any way, such as evading pursuit, plotting a Jump, or navigating hazardous space, the Ship's ♦ Diamonds will be one of the Capabilities in the Challenge.</p>
+<h4 id="spades-capability"><strong>♠ Spades Capability</strong><a class="headerlink" href="#spades-capability" title="Permanent link">&para;</a></h4>
+<p>The Ship's ♠ Spades Capability represents its offensive systems: weapons, firepower, and the ability to project force. When a Challenge involves attacking another Ship, blowing up an asteroid, or otherwise using the Ship's arsenal, the Ship's ♠ Spades will be one of the Capabilities in the Challenge.</p>
+<h4 id="hearts-capability"><strong>♥ Hearts Capability</strong><a class="headerlink" href="#hearts-capability" title="Permanent link">&para;</a></h4>
+<p>The Ship's ♥ Hearts Capability represents its crew support systems: the Medbay, Galley, cargo bays, and other Components that keep the crew running and the Ship functioning as a home base. When a Challenge involves recovering aboard the Ship or hauling passengers and goods, the Ship's ♥ Hearts will be one of the Capabilities in the Challenge.</p>
+<h2 id="the-ship-sheet">The Ship Sheet<a class="headerlink" href="#the-ship-sheet" title="Permanent link">&para;</a></h2>
+<p>The Ship Sheet has the following attributes:</p>
+<ul>
+<li>Ship Class</li>
+<li>Ship Components</li>
+<li>Capability Fit Maximums</li>
+<li>XP and Adversity Tracks</li>
+<li>Special Moves</li>
+</ul>
+<p>The following sections cover Ship Class, Ship Components, and Capability Fit Maximums. XP and Adversity Tracks, Special Moves, and how the Players improve their Ship with XP and Loot are covered on the <a href="../advancement/#upgrading-your-ship">Advancement</a> page.</p>
+<h2 id="ship-class">Ship Class<a class="headerlink" href="#ship-class" title="Permanent link">&para;</a></h2>
+<p>The first thing the crew need to decide on is the Ship Class, which defines the Ship's starting configuration. Is it a fast fighter? A slow but massive cargo hauler? An armored warship? Ship Class defines the following aspects of the Ship:</p>
+<ul>
+<li><strong>Max Component Size</strong>: the largest single Ship Component (by Fit Rating) that can be installed on the Ship.</li>
+<li><strong>Capability Fit Maximums</strong>: For each Ship Capability (♣ Defense, ♦ Engine, ♠ Offense, ♥ Crew), the total Fit Rating of Components the Ship can install in that category. Capability Fit Maximums can be raised later via <a href="../advancement/#upgrading-your-ship">Upgrading Your Ship</a>.</li>
+<li>Two <strong>Ship Special Moves</strong>: powerful special abilities the Ship can trigger when its Adversity Track is full. See <a href="../advancement/#special-moves">Special Moves</a> for how they are triggered.</li>
+</ul>
+<div class="admonition note">
+<p class="admonition-title">Scenes</p>
+<p>Some Ship Special Moves (as well as Quality Abilities) are limited in scope to a Scene. Like in a movie, a Scene continues until there's a "cut" to a different location, time, or situation. A Scene will normally involve more than one Challenge but the GM ultimately determines when a given Scene begins and ends.</p>
+</div>
+<h2 id="ship-classes">Ship Classes<a class="headerlink" href="#ship-classes" title="Permanent link">&para;</a></h2>
+<p>Below are three Ship Classes the GM can use to start a game. Perhaps the Players want their Characters to have a small squad of single-seater attack ships. Or late game, perhaps they trade up to a capital ship. The GM can make custom Ship Classes to cover these cases and more. The Ship Classes below represent a standard ship you might find in a sci-fi movie or TV show and are good starters for the crew:</p>
+<table>
+<thead>
+<tr>
+<th>Ship Class</th>
+<th style="text-align: center;">Max Component Size</th>
+<th style="text-align: center;">Defense</th>
+<th style="text-align: center;">Engine</th>
+<th style="text-align: center;">Offense</th>
+<th style="text-align: center;">Crew</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Vagabond</td>
+<td style="text-align: center;">6</td>
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">2</td>
+</tr>
+<tr>
+<td>Vagabond</td>
+<td style="text-align: center;"><strong>Special Move:</strong> <ins>What a Piece of Junk</ins>: Ignore a Ship Condition for one Scene.</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+<tr>
+<td>Vagabond</td>
+<td style="text-align: center;"><strong>Special Move:</strong> <ins>Overdrive</ins>: Treat an Engine Component as if its Rating was doubled for one Scene. The Component is disabled after the Scene.</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+<tr>
+<td>Star Cruiser</td>
+<td style="text-align: center;">6</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">6</td>
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">2</td>
+</tr>
+<tr>
+<td>Star Cruiser</td>
+<td style="text-align: center;"><strong>Special Move:</strong> <ins>Battle-tested</ins>: Treat a Ship Condition as an Advantage for one Scene (players need to justify with fiction).</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+<tr>
+<td>Star Cruiser</td>
+<td style="text-align: center;"><strong>Special Move:</strong> <ins>Overcharge</ins>: Treat a Weapon Component as if its Rating was doubled for one Scene. The Component is disabled after the Scene.</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+<tr>
+<td>Merchantman</td>
+<td style="text-align: center;">6</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">6</td>
+</tr>
+<tr>
+<td>Merchantman</td>
+<td style="text-align: center;"><strong>Special Move:</strong> <ins>Retreat</ins>: Get to somewhere safe.</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+<tr>
+<td>Merchantman</td>
+<td style="text-align: center;"><strong>Special Move:</strong> <ins>Brace for Impact</ins>: Treat a Defense Component as if its Rating was doubled for one Scene. The Component is disabled after the Scene.</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+</tbody>
+</table>
+<h2 id="ship-components">Ship Components<a class="headerlink" href="#ship-components" title="Permanent link">&para;</a></h2>
+<p>Every Ship Component has one Capability and a Fit Rating. The full list of Ship Components is available on the <a href="../ship-components/">Ship Components</a> page. Below, we will describe how Ship Components work.</p>
+<h3 id="ship-component-capability">Ship Component Capability<a class="headerlink" href="#ship-component-capability" title="Permanent link">&para;</a></h3>
+<p>While a Character Sheet has four Character Capabilities, a Ship Component only has one Capability. This will always be the Ship-based Capability brought into a Ship Challenge when that Component is being used by a Character.</p>
+<p>Just like Character Capability, a Ship Component Capability will also have a Rating of Ace (low) to King (high). See <a href="../playing-the-game/">Playing the Game</a> for more information on how Ship Component Capabilities are used in a Challenge.</p>
+<h3 id="ship-component-fit-rating">Ship Component Fit Rating<a class="headerlink" href="#ship-component-fit-rating" title="Permanent link">&para;</a></h3>
+<p>A Ship Component also has a Fit Rating, which defines how much of a Ship's resources it consumes when installed. Ships have Capability Fit Maximums that cap these resources, limiting which Components can be installed together on the Ship. We go into this in detail next.</p>
+<h2 id="capability-fit-maximums">Capability Fit Maximums<a class="headerlink" href="#capability-fit-maximums" title="Permanent link">&para;</a></h2>
+<p>Narratively, a Capability Fit Maximum represents the space, energy, and computing resources a Ship devotes to each of its four subsystems: defense, engine, offense and crew. Ships are designed by their manufacturers to serve different purposes. Some are designed to support a lot of offensive weapons whereas others are designed to have very fast engines.</p>
+<p>To represent this in the game, a Ship has a Capability Fit Maximum for each suit. It defines the total Fit Rating of Components the Ship can install in that suit. Add up all the Component Fit Ratings for a suit and the total can never exceed that suit's Capability Fit Maximum. Fortunately, you don't need to do this math; the <a href="https://docs.google.com/spreadsheets/d/1k8KlhKZt_u4vRkoJlK2iIIUQDEaJvc7lufRf-dvV3xs">Ship Sheet</a> will do it for you.</p>
+<h2 id="max-component-size">Max Component Size<a class="headerlink" href="#max-component-size" title="Permanent link">&para;</a></h2>
+<p>Every Ship also has a <strong>Max Component Size</strong>, which caps the Fit Rating of any <strong>single</strong> Component installed on the Ship, regardless of suit. This is separate from Capability Fit Maximums, which cap the total Fit Rating for a suit. For example, a Ship might have a ♥ Crew Capability Fit Maximum of 8, which is sufficient budget for a Cargo Bay IV (Fit Rating 8). Even so, if the Ship's Max Component Size is only 6, it cannot install the Cargo Bay IV because no single Component may exceed the Max Component Size, no matter how much room its suit's Fit Maximum allows.</p>
+<h2 id="starter-loadouts">Starter Loadouts<a class="headerlink" href="#starter-loadouts" title="Permanent link">&para;</a></h2>
+<p>Once the crew has picked a Ship Class, they need to fit the Ship out with starting Components. The recommended budget is 14 Loot for the cost of all starting Components combined, but a GM can provide a different budget, or even a Ship already fitted with starting Components.</p>
+<p><strong>Restricted</strong> Components (marked <code>+restricted</code>) are available from the start only if the crew's backstory justifies them. For example, a smuggler crew might start with a Hacked Transponder, but a government security team would likely not.</p>
+<p>Below are proposed loadouts for each Ship Class at the 14 Loot budget.</p>
+<h3 id="vagabond-starter">Vagabond starter<a class="headerlink" href="#vagabond-starter" title="Permanent link">&para;</a></h3>
+<p>A light-freighter jack-of-all-trades.</p>
+<table>
+<thead>
+<tr>
+<th>Component</th>
+<th style="text-align: center;">Loot</th>
+<th style="text-align: left;">Fit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sublight Drive I</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: left;">♦ Engine 1</td>
+</tr>
+<tr>
+<td>Jump Drive Mark I</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: left;">♦ Engine 1</td>
+</tr>
+<tr>
+<td>Jump Atlas Mark III</td>
+<td style="text-align: center;">6</td>
+<td style="text-align: left;">♦ Engine 0</td>
+</tr>
+<tr>
+<td>Laser Cannon I</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: left;">♠ Offense 2</td>
+</tr>
+<tr>
+<td>Ray Shield I</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: left;">♣ Defense 1</td>
+</tr>
+<tr>
+<td>Hacked Transponder I (<code>+restricted</code>)</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: left;">♦ Engine 0</td>
+</tr>
+</tbody>
+</table>
+<p><em>Vibe</em>: Aged trader with a tuned-up Atlas for tricky Jumps and a spoofed transponder for shady ports. Nothing exceptional in any suit, but no glaring weaknesses. This is the <strong>Antares'</strong> starting configuration in the arc examples. Jump Atlas Mark III works best when at least one Character has chosen the Astrogator Quality.</p>
+<h3 id="star-cruiser-starter">Star Cruiser starter<a class="headerlink" href="#star-cruiser-starter" title="Permanent link">&para;</a></h3>
+<p>A fast attack ship.</p>
+<table>
+<thead>
+<tr>
+<th>Component</th>
+<th style="text-align: center;">Loot</th>
+<th style="text-align: left;">Fit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sublight Drive II</td>
+<td style="text-align: center;">4</td>
+<td style="text-align: left;">♦ Engine 2</td>
+</tr>
+<tr>
+<td>Jump Drive Mark I</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: left;">♦ Engine 1</td>
+</tr>
+<tr>
+<td>Jump Atlas Mark I</td>
+<td style="text-align: center;">4</td>
+<td style="text-align: left;">♦ Engine 0</td>
+</tr>
+<tr>
+<td>Laser Cannon I</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: left;">♠ Offense 2</td>
+</tr>
+<tr>
+<td>Ablative Armor I</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: left;">♣ Defense 2</td>
+</tr>
+<tr>
+<td>Tractor Beam (<code>+restricted</code>)</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: left;">♦ Engine 2</td>
+</tr>
+</tbody>
+</table>
+<p><em>Vibe</em>: Bounty hunter / privateer. Sublight Drive II (Rating 4) means real speed in a dogfight, a Laser Cannon I gives it a bite, and the Tractor Beam holds a mark still once it's run down. Ablative Armor I absorbs one Component Consequence, but with no shield aboard the Star Cruiser would rather avoid getting hit at all, leaning on offense and evasive flying to win its fights. A basic Jump Atlas Mark I keeps ordinary Jumps within reach.</p>
+<h3 id="merchantman-starter">Merchantman starter<a class="headerlink" href="#merchantman-starter" title="Permanent link">&para;</a></h3>
+<p>A heavy freighter.</p>
+<table>
+<thead>
+<tr>
+<th>Component</th>
+<th style="text-align: center;">Loot</th>
+<th style="text-align: left;">Fit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sublight Drive I</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: left;">♦ Engine 1</td>
+</tr>
+<tr>
+<td>Jump Drive Mark I</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: left;">♦ Engine 1</td>
+</tr>
+<tr>
+<td>Jump Atlas Mark I</td>
+<td style="text-align: center;">4</td>
+<td style="text-align: left;">♦ Engine 0</td>
+</tr>
+<tr>
+<td>Laser Cannon I</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: left;">♠ Offense 2</td>
+</tr>
+<tr>
+<td>Ray Shield I</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: left;">♣ Defense 1</td>
+</tr>
+<tr>
+<td>Ablative Armor I</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: left;">♣ Defense 2</td>
+</tr>
+<tr>
+<td>Cargo Bay I</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: left;">♥ Crew 1</td>
+</tr>
+<tr>
+<td>Galley</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: left;">♥ Crew 1</td>
+</tr>
+</tbody>
+</table>
+<p><em>Vibe</em>: A working merchant ship. Cargo Bay I gives solid hauling capacity (4 Loot storage) and a Galley enables passenger transport and a place for Characters to interact on long hauls. Laser Cannon I plus Ablative Armor I handle self-defense; the Merchantman isn't looking for fights but can absorb Conditions when trouble finds it. Jump Drive Mark I paired with a Jump Atlas Mark I means the crew's Astrogator sticks mostly to well-trafficked Jump Corridors.</p>
+<h2 id="buying-and-selling-ships">Buying and Selling Ships<a class="headerlink" href="#buying-and-selling-ships" title="Permanent link">&para;</a></h2>
+<p>A crew's first Ship may not be their last. No amount of XP will raise a Ship's Max Component Size, so some Components will always be out of a starter Ship's reach. A Ray Shield IV or a Cargo Bay IV calls for a bigger and better Ship.</p>
+<p>The GM should use the following guidelines when deciding what new Ships might be available for the Characters to purchase. The GM can also use this guide as a means of balancing and sizing new Ships that the Characters find more... creative ways of acquiring.</p>
+<div class="admonition note">
+<p class="admonition-title">Loans</p>
+<p>Ships are very expensive, in part because a crew may need to expand their Loot Tracks just to hold enough Loot to buy one. If the crew really wants a Ship and does not want to wait, the GM can have an NPC (or NPC organization) offer them a loan. The loan acts as an Entrenched Complication that only goes away once it's paid off in full. As with any other Complication, the GM can use it to introduce Challenges for the Characters. Perhaps their creditor wants them to do a side mission or demands an installment payment.</p>
+</div>
+<h3 id="ship-price">Ship Price<a class="headerlink" href="#ship-price" title="Permanent link">&para;</a></h3>
+<p>A Ship's price in Loot comes from its capacity:</p>
+<p><strong>Ship Price = (the four Capability Fit Maximums added together + Max Component Size) ÷ 2, rounded down.</strong></p>
+<p>This price is for a Ship sold empty, as most new Ships will be. Components are bought separately, as described in <a href="../advancement/#spending-loot-to-buy-new-ship-components">Spending Loot to buy new Ship Components</a>.</p>
+<div class="admonition note">
+<p class="admonition-title">Designing New Ship Classes</p>
+<p>The GM is free to make up new Ship Classes beyond the three starters. Set the new Class's Capability Fit Maximums and Max Component Size to fit its purpose, then run the pricing formula to determine what it costs. For guidance, all three starter Ships would cost 10 Loot bought new with no Components.</p>
+</div>
+<p>As always, the GM decides where Ships are for sale. A backwater station may have nothing on offer bigger than a shuttle, while a core world shipyard stocks Ships of every size.</p>
+<div class="admonition note">
+<p class="admonition-title">Discount Ships</p>
+<p>The GM may allow Players to buy a used Ship at a discount if Conditions or even Complications come attached to it. A Ship with a Railgun that is operating at half capacity isn't going to sell for top dollar. And a rightful owner still hunting for their stolen property makes for a motivated seller. There's no hard-and-fast formula for this; the GM can use their judgment to offer a Ship at a price the Characters can actually afford while ensuring they pay for it in other ways.</p>
+</div>
+<h3 id="selling-and-trading-in">Selling and Trading In<a class="headerlink" href="#selling-and-trading-in" title="Permanent link">&para;</a></h3>
+<p>As a rule of thumb, a crew can sell their current Ship for <strong>half its Ship Price, rounded down</strong>. So a starter Ship would bring in 5 Loot as a trade-in toward the next Ship.</p>
+<p>If the Ship's Capability Fit Maximums have been raised with XP, the upgrades don't automatically raise the price; buyers assume they're looking at a stock Ship. The Characters may make a Challenge to convince the buyer the upgrades are worth paying for. On a Success, the Ship Price is computed from the Ship's current Capability Fit Maximums, and the sale still brings in half of that, rounded down. On a Failure, the buyer is still only willing to pay half of what the stock Ship Class is worth. The Characters can always look for another sucker at another port, after they've dealt with the Consequences of the Failure at this one!</p>
+<p>When trading up:</p>
+<ul>
+<li>Components uninstall and move to the new Ship at no cost, provided the crew has hangar time and each Component fits under the new Ship's Capability Fit Maximums and Max Component Size. The same goes for crews that own more than one Ship: Components can be swapped between Ships whenever the crew has a hangar and time to do the work.</li>
+<li>Capability Fit Maximums raised with Ship XP do not transfer. Those upgrades were tweaks to that particular frame, and the new Ship starts at its own Class maximums.</li>
+<li>Banked Ship XP and Adversity Points stay with the Ship that earned them, as described in <a href="../running-the-game/#multiple-ships">Multiple Ships</a>. The new Ship's Tracks start empty.</li>
+</ul>
+<p>Whether Components themselves can be sold for Loot is up to the GM. If they allow it, a good guideline is half the Component's Loot cost, rounded down, the same rate Ships trade at. This means some starter Components might not even fetch 1 Loot, and that's fine; the market is slim for second-hand entry-level gear.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../character-creation/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Character Creation">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Character Creation
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../playing-the-game/" class="md-footer__link md-footer__link--next" aria-label="Next: Playing the Game">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Playing the Game
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Version 1.1.0
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      <script id="__config" type="application/json">{"base": "..", "features": ["content.code.copy", "content.tooltips", "navigation.expand", "navigation.footer", "navigation.indexes", "navigation.sections", "navigation.tracking", "search.highlight", "search.suggest", "toc.follow"], "search": "../assets/javascripts/workers/search.973d3a69.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": {"default": "latest", "provider": "mike"}}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.f55a23d4.min.js"></script>
+      
+        <script src="../assets/javascripts/font-size-toggle.js"></script>
+      
+        <script src="../assets/javascripts/quality-modal.js"></script>
+      
+        <script src="../assets/javascripts/card-notation.js"></script>
+      
+        <script src="../assets/javascripts/suit-styling.js"></script>
+      
+        <script src="../assets/javascripts/grid-cards.js"></script>
+      
+        <script src="../assets/javascripts/table-rowspan.js"></script>
+      
+        <script src="../assets/javascripts/table-colspan.js"></script>
+      
+        <script src="../assets/javascripts/outdated-banner.js"></script>
+      
+    
+  </body>
+</html>

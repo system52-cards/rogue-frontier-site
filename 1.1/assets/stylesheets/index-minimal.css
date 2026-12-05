@@ -1,0 +1,68 @@
+/**
+ * Minimal styling for index page
+ * Extracted from scifi-theme.css - only styles needed for ROGUE FRONTIER landing page
+ */
+
+:root {
+  --retro-cyan: #00d9ff;
+  --retro-glow: rgba(0, 217, 255, 0.5);
+}
+
+/* H1 - Big title with retro glow */
+.md-typeset h1 {
+  color: var(--retro-cyan);
+  text-shadow:
+    0 0 10px var(--retro-glow),
+    0 0 20px var(--retro-glow);
+  margin-bottom: 0.5rem;
+  line-height: 1.2;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* H2 - Section headers with cyan accent */
+.md-typeset h2 {
+  color: var(--retro-cyan);
+  margin-top: 3rem;
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid var(--retro-cyan);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* Horizontal rules as gradient dividers */
+.md-typeset hr {
+  border: none;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--retro-cyan),
+    transparent
+  );
+  margin: 2.5rem 0;
+  opacity: 0.5;
+}
+
+/* Grid card headers - cyan color for titles */
+.md-typeset .grid.cards h3,
+.md-typeset .grid.cards > ul > li > strong:first-child {
+  color: var(--retro-cyan);
+}
+
+/* Bold links - bright cyan for Getting Started section */
+.md-typeset strong a,
+.md-typeset a strong {
+  color: var(--retro-cyan);
+}
+
+/* Hide sidebar navigation title */
+.md-sidebar--primary .md-nav__title {
+  display: none;
+}
+
+/* More spacious navigation */
+.md-nav__link {
+  padding: 0.6rem 0.8rem;
+}

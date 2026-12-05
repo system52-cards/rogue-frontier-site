@@ -1,0 +1,4 @@
+/* Vertically center inline brand wordmarks with the surrounding text. */
+.md-typeset img.inline-logo {
+  vertical-align: middle;
+}

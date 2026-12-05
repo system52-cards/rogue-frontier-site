@@ -1,0 +1,39 @@
+/**
+ * Card Notation Styling
+ * Styles card notations to look like unified card elements with cyan background
+ * and proper suit colors (black for clubs/spades, red for diamonds/hearts)
+ */
+
+.card-notation {
+  display: inline-block;
+  background-color: #00a8cc; /* Cyan background to match suit styling */
+  padding: 1px 6px;
+  border-radius: 3px;
+  font-family: monospace;
+  font-weight: 600;
+  font-size: 0.95em;
+  line-height: 1;
+  white-space: nowrap;
+  vertical-align: baseline;
+  margin: 0 2px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.15);
+  min-width: 2.2em; /* Fixed width to make all cards same size */
+  text-align: center;
+}
+
+/* Card value (number/letter) is always white */
+.card-value {
+  color: #ffffff;
+}
+
+/* Black suits - spades and clubs */
+.card-suit.suit-clubs,
+.card-suit.suit-spades {
+  color: #000000;
+}
+
+/* Red suits - diamonds and hearts */
+.card-suit.suit-diamonds,
+.card-suit.suit-hearts {
+  color: #b22222;
+}

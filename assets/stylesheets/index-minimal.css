@@ -34,6 +34,16 @@
   border: 0;
 }
 
+/* Home page hero: thin cyan frame with the same glow as the headings, tying
+   the warm logo art into the cyan site theme. */
+.md-typeset img[src$="intro.png"] {
+  border: 2px solid var(--retro-cyan);
+  border-radius: 4px;
+  box-shadow:
+    0 0 10px var(--retro-glow),
+    0 0 22px rgba(0, 217, 255, 0.25);
+}
+
 /* H2 - Section headers with cyan accent */
 .md-typeset h2 {
   color: var(--retro-cyan);
